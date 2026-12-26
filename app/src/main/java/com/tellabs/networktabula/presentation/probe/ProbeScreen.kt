@@ -636,8 +636,8 @@ private fun TransportBreakdownRow(
         TransportCard(
             title = "Mobile",
             result = mobile,
-            containerColor = YellowSurface,
-            accentColor = YellowDeep,
+            containerColor = CardWhite,
+            accentColor = MintDeep,
             modifier = Modifier.weight(1f)
         )
     }
