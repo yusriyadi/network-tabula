@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimal bar chart motif in soft yellow & deep green -->
+    <path
+        android:fillColor="#1A2C22"
+        android:pathData="M28,74h52v5h-52z" />
+    <path
+        android:fillColor="#FFF0A6"
+        android:strokeColor="#1A2C22"
+        android:strokeWidth="3"
+        android:pathData="M31,52h12v22h-12z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#1A2C22"
+        android:strokeWidth="3"
+        android:pathData="M48,34h12v40h-12z" />
+    <path
+        android:fillColor="#FFF0A6"
+        android:strokeColor="#1A2C22"
+        android:strokeWidth="3"
+        android:pathData="M65,44h12v30h-12z" />
+</vector>
